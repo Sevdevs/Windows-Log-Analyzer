@@ -1,0 +1,14 @@
+{"timestamp":"2026-02-07T08:15:00Z","event_id":4625,"event_type":"Security","user":"alex","ip":"203.0.113.10","host":"dc-01","message":"Failed logon: bad password"}
+{"timestamp":"2026-02-07T08:16:00Z","event_id":4625,"event_type":"Security","user":"alex","ip":"203.0.113.10","host":"dc-01","message":"Failed logon: bad password"}
+{"timestamp":"2026-02-07T08:17:00Z","event_id":4625,"event_type":"Security","user":"alex","ip":"203.0.113.10","host":"dc-01","message":"Failed logon: bad password"}
+{"timestamp":"2026-02-07T08:18:00Z","event_id":4625,"event_type":"Security","user":"alex","ip":"203.0.113.10","host":"dc-01","message":"Failed logon: bad password"}
+{"timestamp":"2026-02-07T08:19:00Z","event_id":4625,"event_type":"Security","user":"alex","ip":"203.0.113.10","host":"dc-01","message":"Failed logon: bad password"}
+{"timestamp":"2026-02-07T08:20:00Z","event_id":4624,"event_type":"Security","user":"alex","ip":"203.0.113.10","host":"dc-01","message":"Successful logon"}
+{"timestamp":"2026-02-07T08:35:00Z","event_id":4672,"event_type":"Security","user":"soc-admin","ip":"10.1.0.5","host":"dc-01","message":"Special privileges assigned to new logon"}
+{"timestamp":"2026-02-07T08:40:00Z","event_id":7045,"event_type":"System","user":"svc-deploy","ip":"","host":"app-02","message":"Service installed: remote-agent"}
+{"timestamp":"2026-02-07T08:42:00Z","event_id":4720,"event_type":"Security","user":"helpdesk","ip":"10.1.0.12","host":"dc-01","message":"User account created: temp-ops"}
+{"timestamp":"2026-02-07T08:44:00Z","event_id":4728,"event_type":"Security","user":"helpdesk","ip":"10.1.0.12","host":"dc-01","message":"Added temp-ops to Domain Admins"}
+{"timestamp":"2026-02-07T09:10:00Z","event_id":4625,"event_type":"Security","user":"maria","ip":"198.51.100.77","host":"web-01","message":"Failed logon: bad password"}
+{"timestamp":"2026-02-07T09:11:00Z","event_id":4625,"event_type":"Security","user":"maria","ip":"198.51.100.77","host":"web-01","message":"Failed logon: bad password"}
+{"timestamp":"2026-02-07T09:25:00Z","event_id":4732,"event_type":"Security","user":"soc-admin","ip":"10.1.0.5","host":"dc-01","message":"Added soc-admin to Backup Operators"}
+{"timestamp":"2026-02-07T09:45:00Z","event_id":7045,"event_type":"System","user":"svc-deploy","ip":"","host":"db-01","message":"Service installed: db-agent"}

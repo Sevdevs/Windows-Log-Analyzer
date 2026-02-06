@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "SOC Log Analyzer (CLI)",
+      "type": "python",
+      "request": "launch",
+      "module": "soc_log_analyzer.cli",
+      "args": ["data/sample_events.jsonl"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
